@@ -50,7 +50,8 @@ SOURCE = "climate-data.org (CC BY-NC 4.0)"
 
 
 def check_robots(paths):
-    """Check robots.txt rules for our bot."""
+    """Check robots.txt rules for our bot.
+        Author: Tayba, ID: 202411237"""
     r = requests.get(f"{BASE}/robots.txt", headers=HEADERS, timeout=15)
     r.raise_for_status()
     rp = RobotFileParser()
@@ -60,7 +61,8 @@ def check_robots(paths):
 
 def fetch_page(url):
     """Download a page politely (delay, identified User-Agent, retries) and
-    return a BeautifulSoup object."""
+    return a BeautifulSoup object.
+     Author: Tayba, ID: 202411237"""
     last_error = None
     for attempt in range(MAX_RETRIES + 1):
         try:
@@ -75,7 +77,8 @@ def fetch_page(url):
 
 
 def get_month_links(soup, city_url):
-    """Find the month-page links on a city page (pagination links)."""
+    """Find the month-page links on a city page (pagination links).
+     Author: Tayba, ID: 202411237"""
     links = set()
     for a in soup.select('a[href*="/t/"]'):
         full = urljoin(city_url, a["href"])
@@ -85,7 +88,8 @@ def get_month_links(soup, city_url):
 
 
 def parse_climate_table(soup, city):
-    """Parse the monthly climate table (CSS selectors) into a DataFrame."""
+    """Parse the monthly climate table (CSS selectors) into a DataFrame.
+     Author: Tayba, ID: 202411237"""
     rows = []
     for table in soup.select("table"):
         for tr in table.select("tr"):
@@ -109,7 +113,8 @@ def parse_climate_table(soup, city):
 
 
 def scrape_all_cities():
-    """Monthly climate per station (each city is fetched once)."""
+    """Monthly climate per station (each city is fetched once).
+     Author: Tayba, ID: 202411237"""
     climate = {city: parse_climate_table(fetch_page(url), city)
                for city, url in CITY_URLS.items()}
     frames = []
@@ -122,13 +127,16 @@ def scrape_all_cities():
 
 
 def _first_number(text):
+    """Return the first number found in a text, or None.
+    Author: Tayba, ID: 202411237"""
     match = NUM.search(text)
     return float(match.group()) if match else None
 
 
 def _column_map(header_cells):
     """Find which column holds which metric from the header text, so an extra
-    column (e.g. sea temperature) does not shift the values."""
+    column (e.g. sea temperature) does not shift the values.
+    Author: Tayba, ID: 202411237"""
     texts = [c.get_text(" ", strip=True).lower() for c in header_cells]
     mapping = {}
     for i, text in enumerate(texts):
@@ -146,7 +154,8 @@ def _column_map(header_cells):
 def parse_daily_table(soup, city):
     """Parse the daily table of a month page (day, avg/max/min temp, rainfall).
     Note: the daily rainfall column is inconsistent with the monthly total on
-    the same site, so prefer the monthly rainfall for analysis."""
+    the same site, so prefer the monthly rainfall for analysis.
+    Author: Tayba, ID: 202411237"""
     rows = []
     for table in soup.select("table"):
         trs = table.select("tr")
@@ -175,7 +184,8 @@ def parse_daily_table(soup, city):
 
 def scrape_daily_city(city, city_url):
     """Follow the 12 month-page links of one city (pagination) and collect
-    the daily rows. Fails loudly if a page gives no data."""
+    the daily rows. Fails loudly if a page gives no data.
+    Author: Tayba, ID: 202411237"""
     month_links = get_month_links(fetch_page(city_url), city_url)
     if len(month_links) != 12:
         raise RuntimeError(f"{city}: expected 12 month links, found {len(month_links)}")
@@ -190,7 +200,8 @@ def scrape_daily_city(city, city_url):
 
 
 def scrape_daily_all():
-    """Daily climate per station (Al-Zmeileh reuses Amman: no extra requests)."""
+    """Daily climate per station (Al-Zmeileh reuses Amman: no extra requests).
+    Author: Tayba, ID: 202411237"""
     climate = {city: scrape_daily_city(city, url) for city, url in CITY_URLS.items()}
     frames = []
     for station, city in STATION_TO_CLIMATE_CITY.items():
@@ -203,7 +214,8 @@ def scrape_daily_all():
 
 
 def run_tests(df):
-    """Checks on the monthly table."""
+    """Checks on the monthly table.
+    Author: Tayba, ID: 202411237"""
     assert set(df["station"]) == set(STATION_TO_CLIMATE_CITY), "missing stations"
     assert (df.groupby("station").size() == 12).all(), "each station needs 12 months"
     assert df[COLUMNS].notna().all().all(), "missing values in numeric columns"
@@ -214,7 +226,8 @@ def run_tests(df):
 
 
 def run_daily_tests(df):
-    """Checks on the daily table."""
+    """Checks on the daily table.
+    Author: Tayba, ID: 202411237"""
     assert set(df["station"]) == set(STATION_TO_CLIMATE_CITY), \
         f"missing stations: {set(STATION_TO_CLIMATE_CITY) - set(df['station'])}"
     counts = df.groupby("station").size()
