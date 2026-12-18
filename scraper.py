@@ -27,6 +27,7 @@ HEADERS = {"User-Agent": USER_AGENT}
 DELAY_SECONDS = 1.5
 MAX_RETRIES = 2
 
+
 MONTHS = ["January", "February", "March", "April", "May", "June", "July",
           "August", "September", "October", "November", "December"]
 COLUMNS = ["avg_temp_c", "min_temp_c", "max_temp_c", "rainfall_mm",
@@ -40,11 +41,11 @@ CITY_URLS = {
 }
 # Station name (must match the Phase 1 'station' column) -> city used for climate
 STATION_TO_CLIMATE_CITY = {
-    "Greater Amman Municipality": "Amman",
-    "Aqaba": "Aqaba",
-    "Al-Zmeileh": "Amman",   # proxy: no climate page exists for this town
+    "greater_amman municipality": "Amman",
+    "Aqaba_city_station": "Aqaba",
+    "al-zmeileh": "Amman",   # proxy: no climate page exists for this town
 }
-PROXY_STATIONS = {"Al-Zmeileh"}
+PROXY_STATIONS = {"al-zmeileh"}
 SOURCE = "climate-data.org (CC BY-NC 4.0)"
 
 
@@ -120,7 +121,7 @@ def scrape_all_cities():
     frames = []
     for station, city in STATION_TO_CLIMATE_CITY.items():
         df = climate[city].copy().rename(columns={"city": "climate_city"})
-        df.insert(0, "station", station)
+        df.insert(0, "Station", station)
         df["is_proxy"] = station in PROXY_STATIONS
         frames.append(df)
     return pd.concat(frames, ignore_index=True)
@@ -206,7 +207,7 @@ def scrape_daily_all():
     frames = []
     for station, city in STATION_TO_CLIMATE_CITY.items():
         df = climate[city].copy()
-        df.insert(0, "station", station)
+        df.insert(0, "Station", station)
         df["is_proxy"] = station in PROXY_STATIONS
         df["source"] = SOURCE
         frames.append(df)
@@ -216,8 +217,8 @@ def scrape_daily_all():
 def run_tests(df):
     """Checks on the monthly table.
     Author: Tayba, ID: 202411237"""
-    assert set(df["station"]) == set(STATION_TO_CLIMATE_CITY), "missing stations"
-    assert (df.groupby("station").size() == 12).all(), "each station needs 12 months"
+    assert set(df["Station"]) == set(STATION_TO_CLIMATE_CITY), "missing stations"
+    assert (df.groupby("Station").size() == 12).all(), "each station needs 12 months"
     assert df[COLUMNS].notna().all().all(), "missing values in numeric columns"
     assert df["humidity_pct"].between(0, 100).all(), "humidity out of range"
     assert (df["min_temp_c"] <= df["max_temp_c"]).all(), "min temp above max temp"
@@ -228,9 +229,9 @@ def run_tests(df):
 def run_daily_tests(df):
     """Checks on the daily table.
     Author: Tayba, ID: 202411237"""
-    assert set(df["station"]) == set(STATION_TO_CLIMATE_CITY), \
+    assert set(df["Station"]) == set(STATION_TO_CLIMATE_CITY), \
         f"missing stations: {set(STATION_TO_CLIMATE_CITY) - set(df['station'])}"
-    counts = df.groupby("station").size()
+    counts = df.groupby("Station").size()
     assert counts.between(360, 366).all(), f"unexpected day counts: {counts.to_dict()}"
     assert df[DAILY_COLS].notna().all().all(), "missing values in daily columns"
     assert (df["min_temp_c"] <= df["max_temp_c"]).all(), "min temp above max temp"
@@ -252,4 +253,4 @@ if __name__ == "__main__":
     run_daily_tests(daily)
     daily.to_csv("Data/scraped_climate_daily.csv", index=False)
     print(daily.shape)
-    print(daily.groupby("station").size())
+    print(daily.groupby("Station").size())

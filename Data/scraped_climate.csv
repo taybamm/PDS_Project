@@ -1,37 +1,37 @@
-station,climate_city,month,avg_temp_c,min_temp_c,max_temp_c,rainfall_mm,humidity_pct,rainy_days,sun_hours,month_num,source,is_proxy
-Greater Amman Municipality,Amman,January,7.4,3.2,12.0,45,67,5,7.0,1,climate-data.org (CC BY-NC 4.0),False
-Greater Amman Municipality,Amman,February,8.8,4.1,13.7,44,63,6,8.0,2,climate-data.org (CC BY-NC 4.0),False
-Greater Amman Municipality,Amman,March,12.3,6.8,17.8,28,50,4,9.0,3,climate-data.org (CC BY-NC 4.0),False
-Greater Amman Municipality,Amman,April,16.4,10.0,22.5,12,41,2,11.0,4,climate-data.org (CC BY-NC 4.0),False
-Greater Amman Municipality,Amman,May,20.8,14.1,27.2,4,37,1,12.0,5,climate-data.org (CC BY-NC 4.0),False
-Greater Amman Municipality,Amman,June,23.7,17.1,30.5,0,39,0,12.0,6,climate-data.org (CC BY-NC 4.0),False
-Greater Amman Municipality,Amman,July,25.5,19.1,32.5,0,44,0,12.0,7,climate-data.org (CC BY-NC 4.0),False
-Greater Amman Municipality,Amman,August,25.5,19.4,32.5,0,47,0,12.0,8,climate-data.org (CC BY-NC 4.0),False
-Greater Amman Municipality,Amman,September,23.4,17.7,29.9,1,47,0,11.0,9,climate-data.org (CC BY-NC 4.0),False
-Greater Amman Municipality,Amman,October,19.9,14.6,25.5,7,46,2,10.0,10,climate-data.org (CC BY-NC 4.0),False
-Greater Amman Municipality,Amman,November,13.9,8.8,19.1,17,50,3,8.0,11,climate-data.org (CC BY-NC 4.0),False
-Greater Amman Municipality,Amman,December,9.3,4.8,14.0,29,60,4,7.0,12,climate-data.org (CC BY-NC 4.0),False
-Aqaba,Aqaba,January,13.0,8.0,18.1,10,53,2,8.0,1,climate-data.org (CC BY-NC 4.0),False
-Aqaba,Aqaba,February,14.8,9.0,20.5,7,45,2,9.0,2,climate-data.org (CC BY-NC 4.0),False
-Aqaba,Aqaba,March,18.1,11.3,24.4,5,37,1,10.0,3,climate-data.org (CC BY-NC 4.0),False
-Aqaba,Aqaba,April,22.1,14.6,28.9,1,30,0,11.0,4,climate-data.org (CC BY-NC 4.0),False
-Aqaba,Aqaba,May,26.1,18.3,33.1,0,28,0,12.0,5,climate-data.org (CC BY-NC 4.0),False
-Aqaba,Aqaba,June,28.2,20.2,35.5,0,30,0,13.0,6,climate-data.org (CC BY-NC 4.0),False
-Aqaba,Aqaba,July,29.8,22.1,37.0,0,33,0,12.0,7,climate-data.org (CC BY-NC 4.0),False
-Aqaba,Aqaba,August,29.4,21.8,36.7,0,37,0,12.0,8,climate-data.org (CC BY-NC 4.0),False
-Aqaba,Aqaba,September,26.9,19.4,34.1,0,43,0,11.0,9,climate-data.org (CC BY-NC 4.0),False
-Aqaba,Aqaba,October,23.7,17.3,30.1,1,46,0,10.0,10,climate-data.org (CC BY-NC 4.0),False
-Aqaba,Aqaba,November,19.0,13.4,24.6,2,47,1,9.0,11,climate-data.org (CC BY-NC 4.0),False
-Aqaba,Aqaba,December,14.3,9.3,19.6,4,53,1,8.0,12,climate-data.org (CC BY-NC 4.0),False
-Al-Zmeileh,Amman,January,7.4,3.2,12.0,45,67,5,7.0,1,climate-data.org (CC BY-NC 4.0),True
-Al-Zmeileh,Amman,February,8.8,4.1,13.7,44,63,6,8.0,2,climate-data.org (CC BY-NC 4.0),True
-Al-Zmeileh,Amman,March,12.3,6.8,17.8,28,50,4,9.0,3,climate-data.org (CC BY-NC 4.0),True
-Al-Zmeileh,Amman,April,16.4,10.0,22.5,12,41,2,11.0,4,climate-data.org (CC BY-NC 4.0),True
-Al-Zmeileh,Amman,May,20.8,14.1,27.2,4,37,1,12.0,5,climate-data.org (CC BY-NC 4.0),True
-Al-Zmeileh,Amman,June,23.7,17.1,30.5,0,39,0,12.0,6,climate-data.org (CC BY-NC 4.0),True
-Al-Zmeileh,Amman,July,25.5,19.1,32.5,0,44,0,12.0,7,climate-data.org (CC BY-NC 4.0),True
-Al-Zmeileh,Amman,August,25.5,19.4,32.5,0,47,0,12.0,8,climate-data.org (CC BY-NC 4.0),True
-Al-Zmeileh,Amman,September,23.4,17.7,29.9,1,47,0,11.0,9,climate-data.org (CC BY-NC 4.0),True
-Al-Zmeileh,Amman,October,19.9,14.6,25.5,7,46,2,10.0,10,climate-data.org (CC BY-NC 4.0),True
-Al-Zmeileh,Amman,November,13.9,8.8,19.1,17,50,3,8.0,11,climate-data.org (CC BY-NC 4.0),True
-Al-Zmeileh,Amman,December,9.3,4.8,14.0,29,60,4,7.0,12,climate-data.org (CC BY-NC 4.0),True
+Station,climate_city,month,avg_temp_c,min_temp_c,max_temp_c,rainfall_mm,humidity_pct,rainy_days,sun_hours,month_num,source,is_proxy
+greater_amman municipality,Amman,January,7.4,3.2,12.0,45,67,5,7.0,1,climate-data.org (CC BY-NC 4.0),False
+greater_amman municipality,Amman,February,8.8,4.1,13.7,44,63,6,8.0,2,climate-data.org (CC BY-NC 4.0),False
+greater_amman municipality,Amman,March,12.3,6.8,17.8,28,50,4,9.0,3,climate-data.org (CC BY-NC 4.0),False
+greater_amman municipality,Amman,April,16.4,10.0,22.5,12,41,2,11.0,4,climate-data.org (CC BY-NC 4.0),False
+greater_amman municipality,Amman,May,20.8,14.1,27.2,4,37,1,12.0,5,climate-data.org (CC BY-NC 4.0),False
+greater_amman municipality,Amman,June,23.7,17.1,30.5,0,39,0,12.0,6,climate-data.org (CC BY-NC 4.0),False
+greater_amman municipality,Amman,July,25.5,19.1,32.5,0,44,0,12.0,7,climate-data.org (CC BY-NC 4.0),False
+greater_amman municipality,Amman,August,25.5,19.4,32.5,0,47,0,12.0,8,climate-data.org (CC BY-NC 4.0),False
+greater_amman municipality,Amman,September,23.4,17.7,29.9,1,47,0,11.0,9,climate-data.org (CC BY-NC 4.0),False
+greater_amman municipality,Amman,October,19.9,14.6,25.5,7,46,2,10.0,10,climate-data.org (CC BY-NC 4.0),False
+greater_amman municipality,Amman,November,13.9,8.8,19.1,17,50,3,8.0,11,climate-data.org (CC BY-NC 4.0),False
+greater_amman municipality,Amman,December,9.3,4.8,14.0,29,60,4,7.0,12,climate-data.org (CC BY-NC 4.0),False
+Aqaba_city_station,Aqaba,January,13.0,8.0,18.1,10,53,2,8.0,1,climate-data.org (CC BY-NC 4.0),False
+Aqaba_city_station,Aqaba,February,14.8,9.0,20.5,7,45,2,9.0,2,climate-data.org (CC BY-NC 4.0),False
+Aqaba_city_station,Aqaba,March,18.1,11.3,24.4,5,37,1,10.0,3,climate-data.org (CC BY-NC 4.0),False
+Aqaba_city_station,Aqaba,April,22.1,14.6,28.9,1,30,0,11.0,4,climate-data.org (CC BY-NC 4.0),False
+Aqaba_city_station,Aqaba,May,26.1,18.3,33.1,0,28,0,12.0,5,climate-data.org (CC BY-NC 4.0),False
+Aqaba_city_station,Aqaba,June,28.2,20.2,35.5,0,30,0,13.0,6,climate-data.org (CC BY-NC 4.0),False
+Aqaba_city_station,Aqaba,July,29.8,22.1,37.0,0,33,0,12.0,7,climate-data.org (CC BY-NC 4.0),False
+Aqaba_city_station,Aqaba,August,29.4,21.8,36.7,0,37,0,12.0,8,climate-data.org (CC BY-NC 4.0),False
+Aqaba_city_station,Aqaba,September,26.9,19.4,34.1,0,43,0,11.0,9,climate-data.org (CC BY-NC 4.0),False
+Aqaba_city_station,Aqaba,October,23.7,17.3,30.1,1,46,0,10.0,10,climate-data.org (CC BY-NC 4.0),False
+Aqaba_city_station,Aqaba,November,19.0,13.4,24.6,2,47,1,9.0,11,climate-data.org (CC BY-NC 4.0),False
+Aqaba_city_station,Aqaba,December,14.3,9.3,19.6,4,53,1,8.0,12,climate-data.org (CC BY-NC 4.0),False
+al-zmeileh,Amman,January,7.4,3.2,12.0,45,67,5,7.0,1,climate-data.org (CC BY-NC 4.0),True
+al-zmeileh,Amman,February,8.8,4.1,13.7,44,63,6,8.0,2,climate-data.org (CC BY-NC 4.0),True
+al-zmeileh,Amman,March,12.3,6.8,17.8,28,50,4,9.0,3,climate-data.org (CC BY-NC 4.0),True
+al-zmeileh,Amman,April,16.4,10.0,22.5,12,41,2,11.0,4,climate-data.org (CC BY-NC 4.0),True
+al-zmeileh,Amman,May,20.8,14.1,27.2,4,37,1,12.0,5,climate-data.org (CC BY-NC 4.0),True
+al-zmeileh,Amman,June,23.7,17.1,30.5,0,39,0,12.0,6,climate-data.org (CC BY-NC 4.0),True
+al-zmeileh,Amman,July,25.5,19.1,32.5,0,44,0,12.0,7,climate-data.org (CC BY-NC 4.0),True
+al-zmeileh,Amman,August,25.5,19.4,32.5,0,47,0,12.0,8,climate-data.org (CC BY-NC 4.0),True
+al-zmeileh,Amman,September,23.4,17.7,29.9,1,47,0,11.0,9,climate-data.org (CC BY-NC 4.0),True
+al-zmeileh,Amman,October,19.9,14.6,25.5,7,46,2,10.0,10,climate-data.org (CC BY-NC 4.0),True
+al-zmeileh,Amman,November,13.9,8.8,19.1,17,50,3,8.0,11,climate-data.org (CC BY-NC 4.0),True
+al-zmeileh,Amman,December,9.3,4.8,14.0,29,60,4,7.0,12,climate-data.org (CC BY-NC 4.0),True
