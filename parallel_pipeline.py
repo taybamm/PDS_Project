@@ -1,5 +1,7 @@
 """
 Parallel processing component for the Phase 2 data pipeline.
+name:suzanna abdellatif 
+id:202310105
 
 Two real tasks on the project data:
 
