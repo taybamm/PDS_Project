@@ -241,15 +241,15 @@ def run_daily_tests(df):
 if __name__ == "__main__":
     print(check_robots(["/asia/jordan/amman/amman-6326/",
                         "/asia/jordan/aqaba/aqaba-5591/"]))
-    os.makedirs("data", exist_ok=True)
+    os.makedirs("Data", exist_ok=True)
 
     monthly = scrape_all_cities()
     run_tests(monthly)
-    monthly.to_csv("data/scraped_climate.csv", index=False)
+    monthly.to_csv("Data/scraped_climate.csv", index=False)
     print(monthly.shape)
 
     daily = scrape_daily_all()
     run_daily_tests(daily)
-    daily.to_csv("data/scraped_climate_daily.csv", index=False)
+    daily.to_csv("Data/scraped_climate_daily.csv", index=False)
     print(daily.shape)
     print(daily.groupby("station").size())
