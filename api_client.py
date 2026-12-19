@@ -1,3 +1,9 @@
+"""
+api_client.py - HTTP helper for fetching JSON from external APIs.
+
+ Raya Abu Zayyad -202410776
+"""
+
 from __future__ import annotations
 
 import os
