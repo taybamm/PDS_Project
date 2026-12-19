@@ -1,3 +1,11 @@
+"""
+weather_pipeline.py - Fetch daily weather from Open-Meteo and merge it with
+the Phase 1 cleaned air quality dataset.
+
+Raya Abu Zayyad-202410776
+"""
+
+
 from __future__ import annotations
 
 import json
