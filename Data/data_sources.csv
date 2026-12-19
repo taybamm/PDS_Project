@@ -1,0 +1,8 @@
+source_name,url,source_type,date_accessed,fields_used,notes
+Air Quality — Aqaba City Station,https://www.aqms.gov.jo/,CSV (Phase 1 raw),2026-12-18,"date, pm10, o3, no2, so2, co, pm25",Ministry of Environment / AQMS portal
+Air Quality — Greater Amman Municipality,https://www.aqms.gov.jo/,CSV (Phase 1 raw),2026-12-18,"date, pm10, o3, no2, so2, co, pm25","Same portal, Amman station"
+Air Quality — Al-Zmeileh,https://www.aqms.gov.jo/,CSV (Phase 1 raw),2026-12-18,"date, pm10, o3, no2, so2, co, pm25","Same portal, Al-Zmeileh station"
+Open-Meteo Historical Weather Archive — Aqaba,https://archive-api.open-meteo.com/v1/archive,JSON API (no key required),2026-12-18,"temperature_2m_max, temperature_2m_min, temperature_2m_mean, relative_humidity_2m_mean, precipitation_sum, wind_speed_10m_max, wind_direction_10m_dominant",Daily historical weather for Aqaba station coordinates
+Open-Meteo Historical Weather Archive — Greater Amman Municipality,https://archive-api.open-meteo.com/v1/archive,JSON API (no key required),2026-12-18,"temperature_2m_max, temperature_2m_min, temperature_2m_mean, relative_humidity_2m_mean, precipitation_sum, wind_speed_10m_max, wind_direction_10m_dominant",Daily historical weather for Amman station coordinates
+Open-Meteo Historical Weather Archive — Al-Zmeileh,https://archive-api.open-meteo.com/v1/archive,JSON API (no key required),2026-12-18,"temperature_2m_max, temperature_2m_min, temperature_2m_mean, relative_humidity_2m_mean, precipitation_sum, wind_speed_10m_max, wind_direction_10m_dominant",Daily historical weather for Al-Zmeileh station coordinates
+Web-scraped enrichment,https://example.com/scraped-page,HTML (BeautifulSoup/Scrapy),2026-12-18,<fill in the scraped fields>,Respects robots.txt + rate limit (see scraper.py)
